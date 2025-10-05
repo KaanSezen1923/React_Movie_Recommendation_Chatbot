@@ -1,0 +1,8 @@
+# Local environment files
+Backend/.env
+
+# Firebase configuration
+firebase.json
+
+# Python virtual environment
+venv/
